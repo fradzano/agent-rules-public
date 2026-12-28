@@ -1,0 +1,2 @@
+# Line endings are LF on every system: the start script breaks with CRLF, and so does the comparison with the released files.
+* text=auto eol=lf

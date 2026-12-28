@@ -1,0 +1,7 @@
+{
+  "name": "agent-rules",
+  "owner": { "name": "agent-rules" },
+  "plugins": [
+    { "name": "ar", "source": "./", "description": "Agent rules: start check and control skills" }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "labels": [
+    {"name": "Person", "state": "required", "since": "v1.1.0"},
+    {"name": "Access", "state": "required", "since": "v1.1.0"},
+    {"name": "Roles", "state": "required", "since": "v1.1.0"},
+    {"name": "Gate model", "state": "required", "since": "v1.1.0"},
+    {"name": "Effort", "state": "required", "since": "v1.1.0"},
+    {"name": "Budget", "state": "required", "since": "v1.1.0"},
+    {"name": "Workspace", "state": "required", "since": "v1.1.0"},
+    {"name": "Owner", "state": "required", "since": "v1.1.0"},
+    {"name": "Organisation", "state": "required", "since": "v1.1.0", "not_applicable": true},
+    {"name": "Evidence", "state": "required", "since": "v1.1.0", "not_applicable": true},
+    {"name": "Topic address", "state": "required", "since": "v1.1.0"},
+    {"name": "Parked requests", "state": "required", "since": "v1.1.0"},
+    {"name": "Language", "state": "optional", "since": "v1.1.0"},
+    {"name": "Style", "state": "optional", "since": "v1.1.0"},
+    {"name": "Conventions", "state": "optional", "since": "v1.1.0"},
+    {"name": "Role", "state": "optional", "since": "v1.1.0"},
+    {"name": "Tasks", "state": "optional", "since": "v1.1.0"},
+    {"name": "Systems", "state": "optional", "since": "v1.1.0"},
+    {"name": "Models", "state": "optional", "since": "v1.1.0"}
+  ]
+}
